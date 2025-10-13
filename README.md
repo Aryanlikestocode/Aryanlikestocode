@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on automation CI/CD
 - 📫 How to reach me email me aryan.kaushik5126@gmail.com
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: 
+  
 
 <!---
 Aryanlikestocode/Aryanlikestocode is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
